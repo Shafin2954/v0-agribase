@@ -22,7 +22,7 @@ const features = [
     icon: MessageSquare,
     gradient: "from-[var(--ai-accent)] to-[var(--ai-purple)]",
     mediaType: "video" as const,
-    mediaSrc: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pred-6CKrMFL5fuiRwKG2rowZURV7vv9jil.mp4",
+    mediaSrc: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pred2-1moTn9nZK4YhYdqBHdrGSKoZ4P6tEK.mp4",
   },
   {
     title: "Data Analytics & Visualization",
