@@ -58,13 +58,13 @@ export function AIHubSection() {
           className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center"
         >
           {/* Image Container - Left */}
-          <div className="relative">
+          <div className="relative max-w-lg mx-auto lg:mx-0">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-[var(--ai-accent)]/30">
               <Image
                 src="/ai_hub.png"
                 alt="AI Hub Interface"
-                width={800}
-                height={600}
+                width={500}
+                height={400}
                 className="w-full h-auto object-contain"
               />
               {/* Gradient overlay */}

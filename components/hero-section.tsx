@@ -56,13 +56,13 @@ export function HeroSection() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="relative hidden lg:flex justify-center items-center"
           >
-            <div className="relative w-full">
+            <div className="relative w-full max-w-md mx-auto">
               <Image
                 src="/home.png"
                 alt="AgriBase Dashboard"
-                width={600}
-                height={800}
-                className="w-full h-auto object-contain rounded-3xl ring-4 ring-primary/50 shadow-2xl"
+                width={400}
+                height={600}
+                className="w-full h-auto object-contain rounded-3xl ring-8 ring-primary/50 shadow-2xl"
               />
             </div>
           </motion.div>

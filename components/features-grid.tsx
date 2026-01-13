@@ -99,7 +99,7 @@ export function FeaturesGrid() {
         </motion.div>
 
         {/* Alternating Feature Sections - increased spacing from space-y-20/32 to space-y-48/64 */}
-        <div className="space-y-48 lg:space-y-64">
+        <div className="space-y-48 lg:space-y-64 px-4 lg:px-12">
           {features.map((feature, index) => {
             const isEven = index % 2 === 0
 
@@ -113,7 +113,7 @@ export function FeaturesGrid() {
                 className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center"
               >
                 {/* Image/Video Container */}
-                <div className={`relative ${isEven ? "lg:order-2" : "lg:order-1"}`}>
+                <div className={`relative max-w-lg mx-auto lg:mx-0 ${isEven ? "lg:order-2" : "lg:order-1"}`}>
                   <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border/50">
                     {feature.mediaType === "video" && feature.mediaSrc ? (
                       <video
@@ -122,14 +122,14 @@ export function FeaturesGrid() {
                         loop
                         muted
                         playsInline
-                        className="w-full h-auto object-contain"
+                        className="w-full h-auto object-contain max-h-[500px]"
                       />
                     ) : feature.mediaType === "image" && feature.mediaSrc ? (
                       <Image
                         src={feature.mediaSrc || "/placeholder.svg"}
                         alt={feature.title}
-                        width={800}
-                        height={600}
+                        width={500}
+                        height={400}
                         className="w-full h-auto object-contain"
                       />
                     ) : null}
@@ -165,13 +165,13 @@ export function FeaturesGrid() {
             className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center"
           >
             {/* Image Container - Left (even index pattern) */}
-            <div className="relative lg:order-2">
+            <div className="relative lg:order-1 max-w-lg mx-auto lg:mx-0">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-border/50">
                 <Image
                   src="/map.png"
                   alt="Interactive Bangladesh Map"
-                  width={800}
-                  height={600}
+                  width={500}
+                  height={400}
                   className="w-full h-auto object-contain"
                 />
                 {/* Gradient overlay */}
@@ -187,7 +187,7 @@ export function FeaturesGrid() {
             </div>
 
             {/* Text Content - Right */}
-            <div className="space-y-6 lg:order-1">
+            <div className="space-y-6 lg:order-2">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-gradient-to-br from-primary to-secondary shadow-lg">
                 <MapPin className="w-8 h-8 text-white" />
               </div>
@@ -227,7 +227,7 @@ export function FeaturesGrid() {
           </motion.div>
         </div>
 
-        <div className="mt-48 lg:mt-64 grid md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="mt-48 lg:mt-64 grid md:grid-cols-2 gap-6 lg:gap-8 px-4 lg:px-12">
           {bottomCards.map((card, index) => (
             <motion.div
               key={card.title}
